@@ -45,3 +45,4 @@ for movie in filtered:
     st.caption(movie["Summary"])
     if st.button(f"▶️ Play{movie['Title']}", key = movie["Title"]):
         st.video(movie["url"])
+
